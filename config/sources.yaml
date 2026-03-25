@@ -1,0 +1,42 @@
+sources:
+  customers:
+    type: csv
+    path: data/raw/customers.csv
+    description: Customer master data
+
+  products:
+    type: csv
+    path: data/raw/products.csv
+    description: Product catalog
+
+  orders:
+    type: csv
+    path: data/raw/orders.csv
+    description: Order transaction records
+
+  payments:
+    type: json
+    path: data/raw/payments.json
+    orient: records
+    description: Payment records (JSON array)
+
+targets:
+  customers:
+    csv: data/processed/customers.csv
+    parquet: data/processed/customers.parquet
+    sqlite_table: customers
+
+  products:
+    csv: data/processed/products.csv
+    parquet: data/processed/products.parquet
+    sqlite_table: products
+
+  orders:
+    csv: data/processed/orders.csv
+    parquet: data/processed/orders.parquet
+    sqlite_table: orders
+
+  payments:
+    csv: data/processed/payments.csv
+    parquet: data/processed/payments.parquet
+    sqlite_table: payments

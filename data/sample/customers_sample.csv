@@ -1,0 +1,51 @@
+customer_id,first_name,last_name,email,phone,country,city,signup_date,is_active
+865c1997-db48-4159-9c9e-660ecc8a4b51,William,Johnson,johnsonjoshua@example.org,(518)519-6001,United States,Lake Debra,2024-02-27,True
+7217dc9d-90dd-4b27-bde7-cd27b72c7dea,Colin,Abbott,lrobinson@example.com,3268542351,France,Lindsaymouth,2023-10-17,True
+be944d50-5191-4eb7-9baa-f9927845df65,Kelly,Fuller,dudleynicholas@example.net,,DE,Barbaraland,2021-03-23,True
+a96223ee-716e-41c6-9240-0d46a7825c08,Melissa,Delacruz,stanleykendra@example.org,,GB,Ramirezstad,2024-01-06,False
+6df9194f-f9df-42ad-89c4-61bce8ebbe94,Jeremy,Johnson,mitchellclark@example.com,001-719-228-3276x483,United States,Richardland,2024-04-03,True
+78bc0c88-50fc-4125-813b-23b4cf7742f4,Jeffrey,Bright,robinbradley@example.net,837-767-2423x88496,FR,Daviston,2021-03-16,True
+eab46522-00ef-4c6d-8f63-4f4fefd52e4c,Kelly,Moore,hernandezernest@example.net,(791)366-9784x80184,Japan,Lake Nancyview,2024-10-01,True
+da7c008d-e3c3-4ca8-a4e7-81b1a63f1d9b,Sarah,Koch,williamrodriguez@example.net,289-332-5288x0957,BR,Johnbury,2023-01-03,True
+6524bffb-991e-4f12-ab86-7eba51e062a6,Wanda,Santos,millertodd@example.org,001-682-827-8248x96383,Mexico,Lammouth,2021-08-23,True
+fa26861b-5f5d-494c-a98a-eb7975117cc8,Michele,Jones,wrightcaleb@example.org,001-383-293-0103,Germany,West Elizabeth,2023-09-16,True
+a25b33af-0fcc-491d-af43-1b500bdacbc1,Robert,Shields,ambercummings@example.net,001-773-876-3116,Canada,Lake Deniseville,2024-11-09,True
+6bdb3ad0-5558-4dd5-9baf-548305486dcd,Nancy,Jones,powellmatthew@example.org,933.587.2624,Japan,North Deniseside,2020-11-29,True
+e7563ff4-4ee9-4885-8657-172a01a4f6e6,Joseph,Bowers,novaksara@example.org,(267)873-6026,ES,Mitchellside,2020-05-26,True
+b64a0353-6c52-4bbe-9f4e-03ff899c9ca8,Susan,Miller,smoore@example.org,4982050097,BR,North Brooke,2022-02-16,True
+f92685fa-f953-4bfc-9bdd-67f078a79258,James,Moran,richarddavid@example.net,799.609.1699,Mexico,West Randy,2021-03-25,True
+6998464d-4930-4648-a52d-3a4aa7ef31ba,Eric,Bass,stephen10@example.com,+1-791-618-3842x513,Canada,Cherylhaven,2024-08-10,True
+6ba32f96-e851-4d28-9741-9b171c492fb5,James,Walters,contrerasangela@example.net,524-711-8244,DE,Williamview,2021-03-08,True
+16a144cf-cbee-45fa-ad95-d8e490927e91,Charles,Ware,davisrodney@example.com,2053242786,ES,New Barry,2022-07-28,True
+753654d9-c924-4a2b-8d6e-6f0d638cefea,Sara,Young,brandi26@example.org,8454053315,Mexico,Port Lisa,2023-01-08,True
+41c98b40-dd9a-4c42-b2b5-aefa805454da,Donna,Ross,vjohnson@example.com,(534)221-6073x37543,MX,Michelleview,2022-03-28,True
+164c933a-7ea4-4fee-ae71-fc738b56f6b9,Jessica,Edwards,darlene68@example.com,8147294019,IN,South Rachelborough,2022-10-07,True
+b264f7d7-ee30-4122-98f7-e88756c77923,Elizabeth,Nguyen,bradley60@example.net,+1-635-661-5951,FR,Angelaborough,2023-07-09,True
+728f6477-c161-4eeb-baea-ffc74f3618ac,Scott,Lowe,yortega@example.net,001-729-994-6804x4369,DE,Leonburgh,2022-02-27,False
+a1f4a788-10c4-4bd1-afed-4371d408ac8a,Jennifer,Cruz,campbellelizabeth@example.net,813-543-3200x37917,CA,Sancheztown,2023-02-07,True
+dec316c0-ce06-4508-8bc6-ab7af10e6f20,Phyllis,Manning,osbornejeffery@example.net,870.983.1727x88957,Mexico,Colebury,2024-03-17,True
+69a1b4f3-1408-4470-9120-3ffb7b047487,Edward,Reyes,katie87@example.net,347.414.3455,Australia,Lake Jason,2022-06-09,True
+877b3053-379e-43cf-8540-3f60095a107f,Tracy,Nelson,irussell@example.com,(803)566-9096x70546,CA,Johnsonmouth,2022-10-22,True
+67b9d49a-9986-4547-bd75-af81ba34dc18,Nicholas,Lewis,dramsey@example.org,+1-280-669-9016x272,ES,Matthewfurt,2021-09-03,True
+aaca568b-e65b-4b88-8f31-57655ae5c875,David,Caldwell,karen64@example.org,408.505.3100x3309,Mexico,South Holly,2024-05-13,True
+f026ce1c-f801-40ed-885c-d2daca65d5ab,Laura,Knight,gary91@example.org,619-304-9663x1931,France,West Amandastad,2022-01-13,True
+48b7a15c-4a0f-4d20-b25a-5eb0e9f1d10c,Margaret,Vargas,huntermatthew@example.com,916.857.2628x4987,MX,Melissaland,2020-06-10,True
+295a0c6a-b2f4-41a6-866a-3ddef3c85472,Angela,Black,nicole37@example.net,+1-665-607-5273x545,Mexico,North John,2024-04-17,True
+26df0167-1fdb-468f-84dd-c7c14d19c64e,Angela,Cooper,wfreeman@example.org,001-777-970-1436x349,Mexico,Michaelmouth,2020-12-04,True
+999edcca-0994-406f-aa8d-39574ba34df0,Marissa,Phillips,kristopher31@example.net,651.382.3374,GB,Harrytown,2023-01-09,True
+5a8e952c-e69b-4ed2-9ba6-62978cbfacd7,Danny,Jones,joshuamccann@example.net,627-910-9477x7520,ES,Joneston,2022-02-03,False
+b0f97ce1-1d4a-4e94-b78b-c09dc627b95e,Rebekah,Evans,edwardhart@example.com,831-986-9993,Canada,Torreston,2021-04-05,True
+187f9850-4e52-42ab-b59e-373aa2d86524,Antonio,Roberts,mezajared@example.org,912-632-8120x679,Canada,Jacquelinemouth,2023-04-20,True
+55fa56d7-1358-4177-935a-0732ed7c5971,Gabriel,Parker,stanleykendra@example.org,001-336-218-3242,Germany,Scottmouth,2024-10-26,True
+bc3b8632-b380-40a6-bc3a-a1958e73ce11,Barbara,Hines,holly48@example.net,271.690.6594x0139,India,South April,2021-03-14,True
+4a982afe-2a1e-4f5c-aa15-32e61ffbc1a6,Shawn,Edwards,lmoon@example.net,(871)275-6551x25674,MX,Darrellfurt,2022-08-26,True
+8b429855-ca13-4ffd-8fe1-6065edee2946,Sara,Kim,sandovalamy@example.com,6384597703,GB,Martinezbury,2020-07-12,True
+4a85ad1c-0cad-4fca-8bd3-de9f79f7bec0,Mary,Baird,lancesmith@example.com,631-871-2748,Brazil,South Andrea,2022-08-14,True
+df214e62-f5d2-476e-9430-7612db96831d,Sean,Washington,mlee@example.net,001-921-446-5840x4499,France,Andreaside,2020-05-04,False
+465daed3-e1bb-44fb-87ed-f9550b2c1da1,David,Sanford,ugibson@example.org,001-939-263-6057x662,France,Mollymouth,2021-05-24,True
+dcb3a4a3-bca1-448b-aa90-22c6bc4edd9e,Melissa,Villarreal,foxstephen@example.net,(362)717-4596,Brazil,Finleyfort,2021-01-10,True
+45497d0a-168d-4957-823c-45f33840cdc5,Nicholas,Thomas,williamsonjimmy@example.net,631-761-1724x0050,DE,Knightburgh,2022-06-26,True
+064f12c8-bda6-40b0-ac13-e13751f05bf1,Charles,Landry,gregorylynch@example.com,+1-637-492-3747x407,United States,Daniellechester,2020-07-10,True
+4b81963d-f2c9-4d26-87a9-c541d4610548,Marissa,Leach,stephen43@example.com,213.969.5944x0640,GB,New Laurie,2024-11-05,False
+e1c54d95-219f-498a-857c-db61182c5c31,David,Ryan,danaoliver@example.net,001-421-504-7095x21456,United States,Alyssaview,2022-03-10,True
+e4b30dcc-1ee1-45a0-b8d0-52e9b64c5fab,Shawn,Chambers,jonathansummers@example.com,651-371-2368x5160,Australia,Brendastad,2022-05-16,False

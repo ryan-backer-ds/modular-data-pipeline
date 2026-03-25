@@ -1,0 +1,20 @@
+pipeline:
+  batch_size: 1000
+  retry_count: 3
+  retry_delay: 1.0
+  retry_backoff: 2.0
+  log_level: INFO
+
+paths:
+  raw_dir: data/raw
+  staging_dir: data/staging
+  processed_dir: data/processed
+  sample_dir: data/sample
+  reports_dir: data/processed/reports
+
+database:
+  sqlite_path: data/pipeline.db
+
+quality:
+  null_threshold: 0.10
+  min_rows: 1
